@@ -64,6 +64,3 @@ NetError_SafeboxNotFound        = 0x0020
 NetError_NotAvailable           = 0x0021
 
 
-接受：
-DoSendAndWaitForResponse
-
